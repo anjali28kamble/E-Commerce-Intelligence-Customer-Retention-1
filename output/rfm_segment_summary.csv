@@ -1,0 +1,8 @@
+segment,customers,avg_recency,avg_frequency,avg_spending,total_spending
+Inactive One-Time,23684,364.5,1.0,63.84,1512059.15
+Recent One-Time,22661,111.83,1.0,63.01,1427833.64
+High Value New,22475,111.65,1.0,261.26,5871818.72
+High Value Inactive,21737,364.37,1.0,264.36,5746393.05
+Champions,1373,112.76,2.16,343.67,471859.89
+At Risk Repeat,1258,352.45,2.08,300.9,378532.5
+Loyal Customers,170,110.83,2.01,82.15,13964.82

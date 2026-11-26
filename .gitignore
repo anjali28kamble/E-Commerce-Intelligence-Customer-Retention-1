@@ -1,0 +1,30 @@
+
+# Original datasets - keep locally
+Dataset/
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+myenv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Database files
+*.duckdb
+*.db
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
